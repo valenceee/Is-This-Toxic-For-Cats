@@ -1,0 +1,137 @@
+body.landing-page {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.card-row {
+    width: 100%;
+    overflow: hidden;
+    background: transparent;
+    padding: 10px 0;
+    margin: 20px 0;
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+}
+
+.box {
+    width: 250px;
+    min-width: 250px;
+    height: 180px;
+    flex-shrink: 0 ;
+    background: yellow;
+    margin-left: 15px;
+    margin-right: 15px;
+    box-sizing: border-box;
+}
+
+.move-left {
+    animation: scrollLeft 20s linear infinite;
+}
+.move-right {
+    animation: scrollRight 20s linear infinite;
+}
+
+@keyframes scrollLeft {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); } 
+}
+
+@keyframes scrollRight {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
+}
+.title {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    position: relative;
+    flex-grow: 1;
+    width: 100%;
+    padding: 60px 0;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.search-container input {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    width: 90%;
+}
+.search-container {
+    width: 600px;         
+    height: 60px;         
+    border: 2px solid white; 
+    background-color: transparent;
+    display: flex;
+    align-items: center;    
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+.choco-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4;
+
+}
+
+.search-icon {
+    width: 24px;  
+    height: 24px;  
+    margin-left: auto;  
+    filter: invert(1);
+    cursor: pointer;
+}
+
+.right-button {
+    position: absolute;   
+    right: 40px;          
+    bottom: 40px;         
+    display: flex;
+    flex-direction: column;
+    gap: 10px;            
+    width: max-content;
+}
+
+.outline-button {
+    background: transparent;
+    border: 2px solid #ffffff;
+    color: white;
+    padding: 15px 25px;
+    text-align: center;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+}
+
+.outline-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+
